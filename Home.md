@@ -14,3 +14,9 @@ create spine in correct color + font
 https://gist.github.com/gpiancastelli/537923
 
 https://www.goodreads.com/group/show/8095-goodreads-developers
+
+https://dev.to/zgparsons/using-the-goodreads-api-and-11ty-to-create-an-online-bookshelf-han
+
+https://dev.to/tara/how-i-used-the-goodreads-api-to-pick-my-next-read-2le9
+
+inspo: https://daverupert.com/bookshelf
